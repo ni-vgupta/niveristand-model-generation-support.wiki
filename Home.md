@@ -1,1 +1,1 @@
-[Welcome to the niveristand-model-generation-support wiki](docs/Home.md)
+![](https://github.com/ni-vgupta/niveristand-model-generation-support/blob/main/docs/resources/external_mode_setting.png)
